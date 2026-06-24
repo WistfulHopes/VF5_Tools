@@ -27,8 +27,9 @@ for (var i = 0; i < instrCount; i++)
     var opcode = (OpCode)file[codeStart + i * 8];
     var register = file[codeStart + i * 8 + 1];
     var address = BitConverter.ToUInt32(file, (int)(codeStart + i * 8 + 4));
-
+    
     if (i == entryPoint) output += "[entrypoint]\n";
+    output += $"[instr {i}]\n";
     
     var instruction = new Instruction(opcode, register, address);
     output += instruction;

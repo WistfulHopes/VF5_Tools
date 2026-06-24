@@ -283,13 +283,13 @@ public class Instruction(OpCode opcode, byte register, uint address)
                 disasm += "call_pse " + Address;
                 break;
             case OpCode.OpFuncSt:
-                disasm += "func_st";
+                disasm += "\nfunc_st";
                 break;
             case OpCode.OpFuncEd:
                 disasm += "func_ed";
                 break;
             case OpCode.OpNfuncSt:
-                disasm += "nfunc_st";
+                disasm += "\nnfunc_st";
                 break;
             case OpCode.OpNfuncEd:
                 disasm += "nfunc_ed";
